@@ -1,0 +1,80 @@
+body{ 
+    margin: 40px auto;
+    text-align: center;
+    margin-left:40px ;
+    margin-right: 40px;
+    background-color: rgb(43, 39, 39);
+    
+    
+}
+.h11{
+    font-size: 18px;
+    margin-top: 10px;
+    text-align: center;
+    color: rgb(255, 0, 0);
+}
+#flex{
+    display: flex;
+    
+}
+.messi{
+    width: 500px;
+    height: 600px;
+    background-color: rgb(100, 100, 160);
+    border-radius: 25px 0 0 25px;
+
+
+}
+.ronaldo{
+    width: 500px;
+    height: 600px;
+    background-color: rgb(165, 95, 104);
+
+
+}
+.antony{
+    width: 500px;
+    border-radius: 0 25px 25px 0;
+    height: 600px;
+    background-color: rgb(155, 156, 78);
+}
+ 
+button{
+    width: 200px;
+    border: none;
+    height: 40px;
+    border-radius: 12px;
+    background-color: rgb(202, 196, 189);
+}
+
+.bu1{
+    margin-top: 50px;
+    font-size: 22px;
+     font-weight: bold;
+}
+.bu2{
+    margin-top: 50px;
+    font-size: 22px;
+     font-weight: bold;
+}
+.bu3{
+    margin-top: 50px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.bu1:hover{
+   background-color: rgb(0, 0, 0);
+   
+}
+.bu2:hover{
+   background-color: rgb(0, 0, 0);
+   
+}
+.bu3:hover{
+   background-color: rgb(0, 0, 0);
+   
+}
+
+
+
